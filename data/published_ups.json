@@ -668,5 +668,15 @@
     "watts": 1010,
     "min_50": 16,
     "date": "2026-12-04"
+  },
+  {
+    "ups_name": "Router",
+    "slug": "router-runtime-watt-calculator",
+    "title": "Router Runtime (Minutes), VA-to-Watts & Battery Calculator (2026)",
+    "description": "Calculate exact UPS battery backup runtime in minutes, VA-to-Watts Power Factor, and RBC replacement battery specs for Router.",
+    "va": 1500,
+    "watts": 1010,
+    "min_50": 16,
+    "date": "2026-12-12"
   }
 ]
